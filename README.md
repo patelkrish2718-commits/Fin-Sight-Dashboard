@@ -4,10 +4,6 @@
 ## 📌 Project Overview
 An interactive Finance Analytics Dashboard developed using Power BI to analyze financial transactions, customer segments, transaction types, and overall financial performance.
 
-## 📊 Dashboard Preview
-
-![Finance Analytics Dashboard](Finance-Analytics-Dashboard.png)
-
 ## 🛠️ Tools & Technologies
 - Power BI
 - Power Query
